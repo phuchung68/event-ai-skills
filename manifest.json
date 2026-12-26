@@ -1,0 +1,106 @@
+[
+  {
+    "name": "event-concept-brainstorm",
+    "title": "Event Concept Brainstorm",
+    "rating": "Cao",
+    "zip": "/mnt/data/event_skills/downloads/event-concept-brainstorm/skill.zip",
+    "source": "https://www.aitmpl.com/component/skill/development/brainstorming",
+    "bytes": 3877
+  },
+  {
+    "name": "event-visual-philosophy",
+    "title": "Event Visual Philosophy",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-visual-philosophy/skill.zip",
+    "source": "https://www.aitmpl.com/component/skill/creative-design/canvas-design",
+    "bytes": 3903
+  },
+  {
+    "name": "event-theme-system",
+    "title": "Event Theme System",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-theme-system/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/creative-design/theme-factory",
+    "bytes": 3834
+  },
+  {
+    "name": "event-prompt-engineering",
+    "title": "Event Prompt Engineering",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-prompt-engineering/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/ai-research/prompt-engineering-patterns",
+    "bytes": 3930
+  },
+  {
+    "name": "event-reference-image-editor",
+    "title": "Event Reference Image Editor",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-reference-image-editor/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/creative-design/imagegen",
+    "bytes": 3874
+  },
+  {
+    "name": "event-ai-image-model-router",
+    "title": "Event AI Image Model Router",
+    "rating": "Cao",
+    "zip": "/mnt/data/event_skills/downloads/event-ai-image-model-router/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/scientific/generate-image",
+    "bytes": 3825
+  },
+  {
+    "name": "event-remotion-production",
+    "title": "Event Remotion Production",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-remotion-production/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/video/remotion",
+    "bytes": 3778
+  },
+  {
+    "name": "event-remotion-quality",
+    "title": "Event Remotion Quality",
+    "rating": "Cao",
+    "zip": "/mnt/data/event_skills/downloads/event-remotion-quality/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/creative-design/remotion-best-practices",
+    "bytes": 3667
+  },
+  {
+    "name": "event-sora-shot-planner",
+    "title": "Event Sora Shot Planner",
+    "rating": "Cao",
+    "zip": "/mnt/data/event_skills/downloads/event-sora-shot-planner/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/video/sora",
+    "bytes": 3781
+  },
+  {
+    "name": "event-proposal-powerpoint",
+    "title": "Event Proposal PowerPoint",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-proposal-powerpoint/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/document-processing/pptx",
+    "bytes": 3805
+  },
+  {
+    "name": "event-cost-estimator",
+    "title": "Event Cost Estimator",
+    "rating": "Rat cao",
+    "zip": "/mnt/data/event_skills/downloads/event-cost-estimator/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/document-processing/spreadsheet",
+    "bytes": 3968
+  },
+  {
+    "name": "event-pdf-brief-extractor",
+    "title": "Event PDF Brief Extractor",
+    "rating": "Cao",
+    "zip": "/mnt/data/event_skills/downloads/event-pdf-brief-extractor/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/document-processing/pdf",
+    "bytes": 3779
+  },
+  {
+    "name": "event-cultural-research",
+    "title": "Event Cultural Research",
+    "rating": "Cao",
+    "zip": "/mnt/data/event_skills/downloads/event-cultural-research/skill.zip",
+    "source": "https://www.aitmpl.com/component/skills/ai-research/deep-research",
+    "bytes": 3865
+  }
+]
